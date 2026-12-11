@@ -146,6 +146,13 @@ h1, h2, h3 { line-height: 1.4; color: var(--navy); }
 }
 .card h3 { font-size: 20px; font-weight: 800; margin-bottom: 10px; }
 .card p { color: var(--muted); font-size: 16px; }
+.card-link { display: block; color: inherit; transition: transform .15s ease, border-color .15s ease; }
+.card-link:hover { text-decoration: none; transform: translateY(-3px); border-color: var(--gold); }
+.open-hint {
+  display: inline-block; margin-top: 14px; font-weight: 800; font-size: 15px;
+  color: var(--teal);
+}
+.card-note { font-size: 14px; color: var(--muted); margin-top: 12px; }
 
 .tags { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 28px; }
 .tags span {
