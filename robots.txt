@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ehabmhll274-lab.github.io/sitemap.xml
